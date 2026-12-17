@@ -9,7 +9,8 @@
                       "name":  "Unified Repo",
                       "subtitle":  "13 Mirrors · 4K, Uncensored, 1080p \u0026 720p",
                       "author":  "@sudo_solo",
-                      "url":  "https://raw.githubusercontent.com/definatelynagato/Unified-Provider/main/repo.json"
+                      "url":  "https://raw.githubusercontent.com/definatelynagato/Unified-Provider/main/repo.json",
+                      "priority":  true
                   }
               ]
 }
