@@ -1,15 +1,15 @@
 {
-  "id": "lustwave-sources",
-  "name": "LustWave Sources",
-  "description": "Official extension repository registry for LustWave",
-  "version": "1.0.0",
-  "repos": [
-    {
-      "id": "unified-repo",
-      "name": "Unified Repo",
-      "subtitle": "8 Mirrors · 4K, Uncensored, 1080p & 720p",
-      "author": "@sudo_solo",
-      "url": "https://raw.githubusercontent.com/definatelynagato/Unified-Provider/main/repo.json"
-    }
-  ]
+    "id":  "lustwave-sources",
+    "name":  "LustWave Sources",
+    "description":  "Official extension repository registry for LustWave",
+    "version":  "1.0.0",
+    "repos":  [
+                  {
+                      "id":  "unified-repo",
+                      "name":  "Unified Repo",
+                      "subtitle":  "13 Mirrors · 4K, Uncensored, 1080p \u0026 720p",
+                      "author":  "@sudo_solo",
+                      "url":  "https://raw.githubusercontent.com/definatelynagato/Unified-Provider/main/repo.json"
+                  }
+              ]
 }
